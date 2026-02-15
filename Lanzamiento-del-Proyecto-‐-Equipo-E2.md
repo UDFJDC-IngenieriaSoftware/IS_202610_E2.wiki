@@ -1,14 +1,12 @@
-## Lanzamiento del Proyecto - Equipo E2
-
-### Nombre de la Aplicación
+## Nombre de la Aplicación
 *Arriendos360*
 
-### Líder del Equipo
+## Líder del Equipo
 Juan Sebastian Diaz Rodriguez
 
 ---
 
-### Reglas de Funcionamiento del Equipo
+## Reglas de Funcionamiento del Equipo
 
 1. *Comunicación anticipada de dificultades:* Cada integrante debe avisar con anticipación cuando tenga dificultades o impedimentos para realizar la tarea asignada, de modo que el equipo pueda reorganizarse y brindar apoyo a tiempo.
 
@@ -26,7 +24,7 @@ Juan Sebastian Diaz Rodriguez
 
 ---
 
-### Integrantes del Equipo
+## Integrantes del Equipo
 
 | Apellido | Nombre | Correo | Usuario GitHub |
 |---|---|---|---|
