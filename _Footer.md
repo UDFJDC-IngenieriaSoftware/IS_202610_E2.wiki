@@ -1,7 +1,6 @@
-## Lanzamiento del Proyecto - Equipo E2
+#Equipo E2
 
-### Nombre de la Aplicación
-*Arriendos360*
+## Arriendos360
 
 ### Integrantes del Equipo
 
