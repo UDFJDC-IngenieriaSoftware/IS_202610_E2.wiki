@@ -1,7 +1,7 @@
 ## Lanzamiento del Proyecto - Equipo E2
 
 ### Nombre de la Aplicación
-*Arriendos360* - Gestión Inteligente y Segura de Arrendamientos
+*Arriendos360*
 
 ### Líder del Equipo
 Juan Sebastian Diaz Rodriguez
