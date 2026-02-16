@@ -1,0 +1,33 @@
+## Nombre de la Aplicación
+*Arriendos360*
+
+## Líder del Equipo
+Juan Sebastian Diaz Rodriguez
+
+---
+
+## Reglas de Funcionamiento del Equipo
+
+1. *Comunicación anticipada de dificultades:* Cada integrante debe avisar con anticipación cuando tenga dificultades o impedimentos para realizar la tarea asignada, de modo que el equipo pueda reorganizarse y brindar apoyo a tiempo.
+
+2. *Sesiones semanales obligatorias:* Se establecen reuniones semanales los sábados a las 8:00 p.m. o domingos a las 8:30 a.m. La asistencia es obligatoria. Si un integrante no puede asistir, debe avisar con al menos 4 horas de anticipación para reprogramar. Si no hay temas pendientes por revisar, la reunión puede postergarse previo acuerdo entre los 3 integrantes.
+
+3. *Cumplimiento de entregas:* Cada miembro se compromete a entregar sus tareas asignadas en la fecha pactada. Si surge un impedimento, comunicarlo de inmediato para redistribuir la carga, no el día de la entrega.
+
+4. *Respeto y escucha activa:* Las ideas y opiniones de todos tienen el mismo valor. Los desacuerdos se resuelven mediante diálogo y, si no hay consenso, se decide por votación de mayoría.
+
+5. *Comunicación activa:* Cada integrante debe responder los mensajes en un plazo máximo de 1 día a través del canal oficial del equipo (WhatsApp).
+
+6. *Documentación y trazabilidad en GitHub:* Todo el trabajo debe gestionarse bajo los parámetros de entrega definidos para las actividades y proyectos. Se utilizará GitHub como herramienta principal de documentación y control de versiones, permitiendo que cada integrante tenga visibilidad sobre el avance y las contribuciones de los demás.
+
+7. *Consolidado de tareas con responsables y fechas:* Después de cada reunión se debe actualizar un consolidado compartido donde queden registradas las tareas definidas, el responsable de cada una y la fecha límite de entrega. Esto garantiza que todos tengan claridad sobre qué hacer, quién lo hace y para cuándo.
+
+---
+
+## Integrantes del Equipo
+
+| Apellido | Nombre | Correo | Usuario GitHub |
+|---|---|---|---|
+| Diaz Rodriguez | Juan Sebastian | jsediazr@udistrital.edu.co | jsediazr |
+| Merchán León | Laura Alejandra | lamerchanl@udistrital.edu.co | lauramerchanUD |
+| Herrecha Choachi | Marlon Alexander | maherrerac@udistrital.edu.co | |
