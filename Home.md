@@ -2,12 +2,12 @@
 
 ## Arriendos360
 
-## Líder del Equipo
+### Líder del Equipo
 Juan Sebastian Diaz Rodríguez
 
 ---
 
-## Reglas de Funcionamiento del Equipo
+### Reglas de Funcionamiento del Equipo
 
 1. *Comunicación anticipada de dificultades:* Cada integrante debe avisar con anticipación cuando tenga dificultades o impedimentos para realizar la tarea asignada, de modo que el equipo pueda reorganizarse y brindar apoyo a tiempo.
 
@@ -25,7 +25,7 @@ Juan Sebastian Diaz Rodríguez
 
 ---
 
-## Integrantes del Equipo
+### Integrantes del Equipo
 
 | Apellido | Nombre | Correo | Usuario GitHub |
 |---|---|---|---|
