@@ -28,6 +28,8 @@
 | Merchán León | Laura Alejandra | lamerchanl@udistrital.edu.co | lauramerchanUD |
 | Herrecha Choachi | Marlon Alexander | maherrerac@udistrital.edu.co | |
 
+---
+
 ### Líder del Equipo
 
  Juan Sebastian Diaz Rodríguez
