@@ -1,3 +1,5 @@
+# ¡Bienvenido al wiki IS_202610_E2!
+
 ## Nombre de la Aplicación
 *Arriendos360*
 
