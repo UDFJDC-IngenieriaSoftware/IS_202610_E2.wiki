@@ -19,8 +19,11 @@
 7. *Consolidado de tareas con responsables y fechas:* Después de cada reunión se debe actualizar un consolidado compartido donde queden registradas las tareas definidas, el responsable de cada una y la fecha límite de entrega. Esto garantiza que todos tengan claridad sobre qué hacer, quién lo hace y para cuándo.
 
 ---
+
 ### Líder del Equipo
+
 Juan Sebastian Diaz Rodríguez
+
 ---
 
 ### Integrantes del Equipo
