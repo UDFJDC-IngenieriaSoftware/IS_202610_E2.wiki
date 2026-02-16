@@ -1,6 +1,6 @@
 # ¡Bienvenido al wiki IS_202610_E2!
 
-## *Arriendos360*
+## Arriendos360
 
 ## Líder del Equipo
 Juan Sebastian Diaz Rodríguez
