@@ -22,9 +22,9 @@
 
 ### Líder del Equipo
 
-Juan Sebastian Diaz Rodríguez
+ Juan Sebastian Diaz Rodríguez
 
----
+
 
 ### Integrantes del Equipo
 
