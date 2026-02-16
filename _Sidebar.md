@@ -4,8 +4,6 @@
 
 ### Integrantes del Equipo
 
-| Apellido | Nombre | Correo | Usuario GitHub |
-|---|---|---|---|
-| Diaz Rodriguez | Juan Sebastian | jsediazr@udistrital.edu.co | jsediazr |
-| Merchán León | Laura Alejandra | lamerchanl@udistrital.edu.co | lauramerchanUD |
-| Herrecha Choachi | Marlon Alexander | maherrerac@udistrital.edu.co | |
+Juan Sebastian Diaz Rodriguez - jsediazr@udistrital.edu.co
+Laura Alejandra Merchán León - lamerchanl@udistrital.edu.co
+Marlon Alexander Herrecha Choachi - maherrerac@udistrital.edu.co
