@@ -1,10 +1,9 @@
 # ¡Bienvenido al wiki IS_202610_E2!
 
-## Nombre de la Aplicación
-*Arriendos360*
+## *Arriendos360*
 
 ## Líder del Equipo
-Juan Sebastian Diaz Rodriguez
+Juan Sebastian Diaz Rodríguez
 
 ---
 
