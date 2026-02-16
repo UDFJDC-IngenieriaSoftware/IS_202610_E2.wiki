@@ -1,8 +1,4 @@
-# Equipo E2
-
-## Arriendos360
-
-### Integrantes del Equipo
+## Equipo E2
 
 | Nombre Completo | Correo Electrónico |
 | :--- | :--- |
