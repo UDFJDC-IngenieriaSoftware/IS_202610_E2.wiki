@@ -38,4 +38,5 @@
 
 ### Documento PMP
 
-[Documento PMP](https://udistritaleduco-my.sharepoint.com/:w:/g/personal/lamerchanl_udistrital_edu_co/IQDBUJxRF-4pRppipteNDmMzAUkcOTkwXfrTASbrYaQ39CM?e=SGgmQi)
+[~~Documento PMP~~](https://udistritaleduco-my.sharepoint.com/:w:/g/personal/lamerchanl_udistrital_edu_co/IQDBUJxRF-4pRppipteNDmMzAUkcOTkwXfrTASbrYaQ39CM?e=SGgmQi)
+[Documento PMP](https://udistritaleduco-my.sharepoint.com/:w:/g/personal/jsediazr_udistrital_edu_co/IQA7AZQWmRlGQJkUuLoETpBeAdkZ4j3WmhoI-ttS67snjbQ?e=kFFSx9)
