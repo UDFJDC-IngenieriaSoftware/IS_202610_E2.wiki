@@ -43,8 +43,6 @@
 [Documento PMP](https://udistritaleduco-my.sharepoint.com/:w:/g/personal/jsediazr_udistrital_edu_co/IQA7AZQWmRlGQJkUuLoETpBeAdkZ4j3WmhoI-ttS67snjbQ?e=kFFSx9)
 
 ---
-### Documento PMP
-
-[~~Documento PMP~~](https://udistritaleduco-my.sharepoint.com/:w:/g/personal/lamerchanl_udistrital_edu_co/IQDBUJxRF-4pRppipteNDmMzAUkcOTkwXfrTASbrYaQ39CM?e=SGgmQi)
+### Documento SRS
 
 [Documento SRS](https://udistritaleduco-my.sharepoint.com/:w:/r/personal/lamerchanl_udistrital_edu_co/_layouts/15/Doc.aspx?sourcedoc=%7Bfcb36048-9ff4-4adb-9e20-e20ddcac5a77%7D&action=default)
