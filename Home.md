@@ -8,6 +8,14 @@
 * 📊 **PMP:** [~~Documento PMP~~](https://udistritaleduco-my.sharepoint.com/:w:/g/personal/lamerchanl_udistrital_edu_co/IQDBUJxRF-4pRppipteNDmMzAUkcOTkwXfrTASbrYaQ39CM?e=SGgmQi) | [Documento PMP](https://udistritaleduco-my.sharepoint.com/:w:/g/personal/jsediazr_udistrital_edu_co/IQA7AZQWmRlGQJkUuLoETpBeAdkZ4j3WmhoI-ttS67snjbQ?e=kFFSx9)
 * 📋 **SRS:** [Documento SRS](https://udistritaleduco-my.sharepoint.com/:w:/r/personal/lamerchanl_udistrital_edu_co/_layouts/15/Doc.aspx?sourcedoc=%7Bfcb36048-9ff4-4adb-9e20-e20ddcac5a77%7D&action=default)
 * 📐 **SDD:** [Documento SDD](https://udistritaleduco-my.sharepoint.com/:w:/g/personal/lamerchanl_udistrital_edu_co/IQD2xD3_jO0IQa1c0B3hd2PzATc6G4DbxGzin1W1W1-oP2M?e=EpwyeL)
+* **Modelo conceptual individual:**
+
+***Laura
+***Sebastián
+***Marlon
+
+
+* **Diagrama de clases consolidado:** [https://udistritaleduco-my.sharepoint.com/:w:/g/personal/lamerchanl_udistrital_edu_co/IQBXzSpeVy79QrZP0J0LXBxPAQHBZLlAiGrZVKRL9i7PiY4?e=leshFh]
 ---
 
 ## 👥 Integrantes del Equipo
