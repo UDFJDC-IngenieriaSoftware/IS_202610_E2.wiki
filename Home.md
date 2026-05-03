@@ -10,7 +10,7 @@
 * 📐 **SDD:** [Documento SDD](https://udistritaleduco-my.sharepoint.com/:w:/g/personal/lamerchanl_udistrital_edu_co/IQD2xD3_jO0IQa1c0B3hd2PzATc6G4DbxGzin1W1W1-oP2M?e=EpwyeL)
 * **Modelo conceptual individual:**
     - Laura: [Modelo](https://udistritaleduco-my.sharepoint.com/:i:/g/personal/lamerchanl_udistrital_edu_co/IQBHZUrKUhIxRrKLK3-0SlnlAZB92Dmnk3rs-xIP6-q6vwk?e=Y2hAVw)
-    - Sebastián: [text](url)
+    - Sebastián: [Modelo](https://github.com/user-attachments/assets/a6f5401e-01b0-41c8-8c81-29ad5a98b871)
     - Marlon: [text](url)
 
 
@@ -36,5 +36,4 @@
 5. **Comunicación activa:** Cada integrante debe responder los mensajes en un plazo máximo de 1 día a través del canal oficial del equipo (WhatsApp).
 6. **Documentación y trazabilidad en GitHub:** Todo el trabajo debe gestionarse bajo los parámetros de entrega definidos para las actividades y proyectos. Se utilizará GitHub como herramienta principal de documentación y control de versiones, permitiendo que cada integrante tenga visibilidad sobre el avance y las contribuciones de los demás.
 7. **Consolidado de tareas con responsables y fechas:** Después de cada reunión se debe actualizar un consolidado compartido donde queden registradas las tareas definidas, el responsable de cada una y la fecha límite de entrega. Esto garantiza que todos tengan claridad sobre qué hacer, quién lo hace y para cuándo.
-
 
