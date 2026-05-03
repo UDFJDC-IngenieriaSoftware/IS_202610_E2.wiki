@@ -10,9 +10,9 @@
 * 📐 **SDD:** [Documento SDD](https://udistritaleduco-my.sharepoint.com/:w:/g/personal/lamerchanl_udistrital_edu_co/IQD2xD3_jO0IQa1c0B3hd2PzATc6G4DbxGzin1W1W1-oP2M?e=EpwyeL)
 * **Modelo conceptual individual:**
 
-***Laura
-***Sebastián
-***Marlon
+*** Laura
+*** Sebastián
+*** Marlon
 
 
 * **Diagrama de clases consolidado:** [https://udistritaleduco-my.sharepoint.com/:w:/g/personal/lamerchanl_udistrital_edu_co/IQBXzSpeVy79QrZP0J0LXBxPAQHBZLlAiGrZVKRL9i7PiY4?e=leshFh]
