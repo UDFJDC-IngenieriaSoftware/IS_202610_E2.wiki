@@ -11,7 +11,7 @@
 * **Modelo conceptual individual:**
     - Laura: [Modelo](https://udistritaleduco-my.sharepoint.com/:i:/g/personal/lamerchanl_udistrital_edu_co/IQBHZUrKUhIxRrKLK3-0SlnlAZB92Dmnk3rs-xIP6-q6vwk?e=Y2hAVw)
     - Sebastián: [Modelo](https://github.com/user-attachments/assets/a6f5401e-01b0-41c8-8c81-29ad5a98b871)
-    - Marlon: [text](url)
+    - Marlon: [Modelo](https://udistritaleduco-my.sharepoint.com/:i:/g/personal/maherrerac_udistrital_edu_co/IQCF_hFgVI_eQoo6S0ehLaizAeKniL-gT4sIA-wzQh9GVcc?e=XYVEgo)
 
 
 * **Diagrama de clases consolidado:** [Documento](https://udistritaleduco-my.sharepoint.com/:w:/g/personal/lamerchanl_udistrital_edu_co/IQBXzSpeVy79QrZP0J0LXBxPAQHBZLlAiGrZVKRL9i7PiY4?e=leshFh)
